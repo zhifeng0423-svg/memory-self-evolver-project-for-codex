@@ -1,0 +1,6 @@
+﻿# Generated reports
+memories-templates/reports/
+
+# OS / editor
+.DS_Store
+Thumbs.db

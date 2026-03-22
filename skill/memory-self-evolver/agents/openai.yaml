@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory Self Evolver"
+  short_description: "Codex memory logging, promotion, nightly refinement, and weekly reporting workflow"
+  default_prompt: "Use $memory-self-evolver to maintain long-term memory logging, promotion, nightly refinement, and weekly reporting for Codex."
